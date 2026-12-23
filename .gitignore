@@ -1,0 +1,4 @@
+dist/
+build/
+.opencode/
+__pycache__
