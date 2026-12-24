@@ -1,7 +1,7 @@
 # Desktop Pet
 
 <p align="center">
-  <img src="logo.png" alt="Desktop Pet Logo" width="200"/>
+  <img src="/assets/icon.png" alt="Desktop Pet Logo" width="200"/>
 </p>
 
 A simple desktop pet that wanders around your screen.  
